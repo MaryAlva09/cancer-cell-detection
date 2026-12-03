@@ -1,0 +1,29 @@
+
+# Datasets
+data/
+archive/
+dataset_cancer_v1/
+BreakHis - Breast Cancer Histopathological Database/
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Trained models
+models/
+*.h5
+*.keras
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
