@@ -1,0 +1,3 @@
+﻿clase,subtipo_menor,subtipo_mayor,minimo_imagenes,maximo_imagenes,promedio_imagenes,ratio_desequilibrio
+benign,A,F,15,168,74.0,11.2
+malignant,PC,DC,96,635,252.25,6.614583333333333

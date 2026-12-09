@@ -1,0 +1,3 @@
+﻿clase,imagenes,identificadores,grupos,subtipos,peso_individual_v1,peso_total_v1,proporcion_imagenes,proporcion_peso_v1
+benign,296,14,11,4,2.204391891891892,652.5000000000001,0.2268199233716475,0.5000000000000001
+malignant,1009,42,38,4,0.6466798810703667,652.5,0.7731800766283525,0.5

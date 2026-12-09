@@ -1,0 +1,16 @@
+﻿indicador,valor
+imagenes_totales,1305.0
+grupos_totales,49.0
+subtipos_totales,8.0
+ratio_clases,3.4087837837837838
+ratio_subtipos,42.333333333333336
+ratio_grupos,82.0
+imagenes_minimas_grupo,1.0
+imagenes_maximas_grupo,82.0
+promedio_imagenes_grupo,26.632653061224488
+mediana_imagenes_grupo,23.0
+grupos_multisubtipo,2.0
+grupos_multiclase,0.0
+imagenes_top5_grupos,293.0
+proporcion_imagenes_top5,0.22452107279693487
+proporcion_peso_v1_top5,0.22278044893257973

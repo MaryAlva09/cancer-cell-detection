@@ -1,0 +1,11 @@
+{
+    "experimento": "weighted_cnn_40x_v2",
+    "estado": "completado",
+    "fecha_actualizacion_utc": "2026-12-09T21:58:35.686371+00:00",
+    "fecha_inicio_utc": "2026-12-09T21:22:46.609415+00:00",
+    "epocas_completadas": 18,
+    "mejor_epoca": 11,
+    "mejor_val_roc_auc": 0.7535101175308228,
+    "tiempo_segundos": 2148.5624869000167,
+    "test_utilizado": false
+}

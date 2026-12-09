@@ -1,0 +1,18 @@
+{
+    "estado": "candidato",
+    "estrategia": "peso_jerarquico_suavizado",
+    "descripcion": "Ponderación jerárquica suavizada",
+    "alpha_subtipo": 0.5,
+    "alpha_grupo": 0.5,
+    "min_imagenes_grupo": 10,
+    "imagenes_entrenamiento": 1305,
+    "clases": 2,
+    "normalizacion_media": 1.0,
+    "masa_objetivo_por_clase": 652.5,
+    "peso_minimo": 0.3543296456336975,
+    "peso_maximo": 5.321522235870361,
+    "ess": 759.5613083324664,
+    "origen_pesos": "Exclusivamente conjunto de entrenamiento",
+    "entrenamiento_realizado": false,
+    "test_utilizado": false
+}
