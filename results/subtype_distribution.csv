@@ -1,0 +1,9 @@
+﻿subtipo,entrenamiento,validacion,grupos_train,grupos_val,nombre_subtipo
+A,15,0,1,0,Adenosis
+F,168,68,5,1,Fibroadenoma
+PT,38,58,1,1,Tumor filoides
+TA,75,74,5,1,Adenoma tubular
+DC,635,103,27,5,Carcinoma ductal
+LC,134,0,3,0,Carcinoma lobulillar
+MC,144,46,5,1,Carcinoma mucinoso
+PC,96,49,4,2,Carcinoma papilar
