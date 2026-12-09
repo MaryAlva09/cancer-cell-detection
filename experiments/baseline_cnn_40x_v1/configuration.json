@@ -1,0 +1,103 @@
+{
+    "experimento": "baseline_cnn_40x_v1",
+    "version": "1.0.0",
+    "tipo": "baseline",
+    "fecha_registro_utc": "2026-12-09T20:39:56.447558+00:00",
+    "modelo": {
+        "nombre": "CNN_BreakHis_40X",
+        "arquitectura": "CNN desde cero",
+        "parametros_totales": 422881,
+        "entrada": [
+            null,
+            224,
+            224,
+            3
+        ],
+        "salida": [
+            null,
+            1
+        ],
+        "magnificacion": "40X",
+        "clasificacion": "binaria"
+    },
+    "dataset": {
+        "nombre": "BreakHis",
+        "imagenes_totales": 1995,
+        "metodo_division": "Separacion estratificada por clase utilizando codigo_base",
+        "conjuntos": {
+            "train": {
+                "imagenes": 1305,
+                "benignas": 296,
+                "malignas": 1009,
+                "identificadores": 56,
+                "grupos_base": 49
+            },
+            "validation": {
+                "imagenes": 398,
+                "benignas": 200,
+                "malignas": 198,
+                "identificadores": 13,
+                "grupos_base": 10
+            },
+            "test": {
+                "imagenes": 292,
+                "benignas": 129,
+                "malignas": 163,
+                "identificadores": 13,
+                "grupos_base": 11
+            }
+        }
+    },
+    "entrenamiento": {
+        "semilla": 42,
+        "tamano_imagen": [
+            224,
+            224
+        ],
+        "batch_size": 32,
+        "epocas_maximas": 30,
+        "epocas_realizadas": 17,
+        "mejor_epoca": 10,
+        "optimizador": "Adam",
+        "learning_rate_inicial": 0.0001,
+        "funcion_perdida": "BinaryCrossentropy",
+        "criterio_seleccion": "val_roc_auc",
+        "mejor_val_roc_auc": 0.7507196664810181,
+        "pesos_clase": {
+            "0": 2.204391891891892,
+            "1": 0.6466798810703667
+        }
+    },
+    "clasificacion": {
+        "clases": {
+            "0": "benign",
+            "1": "malignant"
+        },
+        "umbral_oficial": 0.5,
+        "umbral_youden_exploratorio": 0.09913954138755798
+    },
+    "metricas_validacion": {
+        "Accuracy": 0.6532663316582915,
+        "Precision": 0.631578947368421,
+        "Sensibilidad": 0.7272727272727273,
+        "Especificidad": 0.58,
+        "F1-score": 0.676056338028169,
+        "Balanced Accuracy": 0.6536363636363636,
+        "ROC-AUC": 0.7508585858585859,
+        "Average Precision": 0.7264667753014805,
+        "MCC": 0.3105844612517933,
+        "FPR": 0.42,
+        "FNR": 0.2727272727272727
+    },
+    "entorno": {
+        "python": "3.11.9",
+        "tensorflow": "2.21.0",
+        "numpy": "2.4.1",
+        "pandas": "3.0.1",
+        "scikit_learn": "1.8.0",
+        "sistema_operativo": "Windows-10-10.0.26300-SP0",
+        "gpu_disponibles": []
+    },
+    "evaluacion_test_realizada": false,
+    "uso_clinico": false
+}

@@ -1,0 +1,74 @@
+{
+    "experimento": "baseline_cnn_40x_v1",
+    "algoritmo_hash": "SHA-256",
+    "archivos": {
+        "cnn_architecture.png": {
+            "sha256": "0cfa76d133641e48b125f310d68e5b47dc034b9e6459d9e9666506a0519968b9",
+            "tamano_bytes": 274939
+        },
+        "configuration.json": {
+            "sha256": "a09169d74d6beeb99792ac5e52e642fe1fd865df4161e4969356f631a9ec3471",
+            "tamano_bytes": 3018
+        },
+        "dataset_split.csv": {
+            "sha256": "08500535a10122db1172c3cee264de1a0b2ae4e1faacdbe70c05d0336b9de64f",
+            "tamano_bytes": 137544
+        },
+        "learning_curves.png": {
+            "sha256": "d3562ed3d00dfb231a7a126e41464bf98ac65851eda82d14b2244dc4527465da",
+            "tamano_bytes": 607431
+        },
+        "model.keras": {
+            "sha256": "f3a5665fe3f9cbd40c0afb17f9f59b374ce93cb0800b4fadb508a0b35180e253",
+            "tamano_bytes": 5176784
+        },
+        "model_summary.txt": {
+            "sha256": "cb0c2c3b3f10107f4502a9e369b9cc4d840c502b61d965e37da74355836703a9",
+            "tamano_bytes": 3653
+        },
+        "subtype_distribution.csv": {
+            "sha256": "e51b509979b5d15bfa06a91721ed32540dd8a3bbc96689ea8bb2ac63cc0489c2",
+            "tamano_bytes": 318
+        },
+        "training_history.csv": {
+            "sha256": "27c31362c17eb842f9feaca4033e7a0c1bf0e832c3f2d8f1f5927bf05754fbd7",
+            "tamano_bytes": 5196
+        },
+        "validation_confusion_matrix.png": {
+            "sha256": "4a779ea957547cb4ab681e43004e551035846f90a78502849566b1b5bb797f24",
+            "tamano_bytes": 127053
+        },
+        "validation_gradcam_errors.csv": {
+            "sha256": "a490f68a0b6b1f0547c9013c5e96131741024e34368c61970ac8269c1f146f16",
+            "tamano_bytes": 2852
+        },
+        "validation_group_metrics.csv": {
+            "sha256": "5c955652715bf389abe219afda955d1b8c4ec54d2b6410bdbb012cd19d9750e3",
+            "tamano_bytes": 1688
+        },
+        "validation_identifier_metrics.csv": {
+            "sha256": "253a1f68b67befedc058ff8fda3089c936986cb168fcc6d0750781520af0132f",
+            "tamano_bytes": 1310
+        },
+        "validation_metrics.csv": {
+            "sha256": "1016a6e5a19de0d4d5d68e265c4faf3bac8d288652b2eae284ce96ffe519e708",
+            "tamano_bytes": 319
+        },
+        "validation_predictions.csv": {
+            "sha256": "20482531a17ac597b7f8f284a7162b72d4d1a8c90d0cd79b4d07a75ba7258f54",
+            "tamano_bytes": 99400
+        },
+        "validation_subtype_metrics.csv": {
+            "sha256": "a44d05e24657d71628c596ab4384ebf0a029bc536aef505f3520ddce5029810f",
+            "tamano_bytes": 740
+        },
+        "validation_threshold_analysis.csv": {
+            "sha256": "c1a117be5aed8c50a013f963c98b66a5d61d2d882aad449d87bd436ecf76c934",
+            "tamano_bytes": 14087
+        },
+        "validation_threshold_comparison.csv": {
+            "sha256": "e008126c68812af2d7076759d68bfc3ddbd4b71eb138739f9138278c18a3f5df",
+            "tamano_bytes": 413
+        }
+    }
+}
